@@ -23,9 +23,6 @@ npm install pomodoro-foreground-service
 
 ### Configure for Android
 
-
-
-
 ### Configure for iOS
 
 Run `npx pod-install` after installing the npm package.

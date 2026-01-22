@@ -1,5 +1,5 @@
 {
-{\n  "platforms": ["android"],
+  "platforms": ["android"],
   "android": {
     "modules": ["expo.modules.pomodoroforegroundservice.PomodoroForegroundServiceModule"]
   }

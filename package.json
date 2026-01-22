@@ -1,4 +1,5 @@
-{  "name": "pomodoro-foreground-service",
+{
+  "name": "pomodoro-foreground-service",
   "version": "0.1.0",
   "description": "Android foreground service module for Pomodoro timer with persistent sticky notifications",
   "main": "build/index.js",
@@ -12,7 +13,9 @@
     "prepublishOnly": "expo-module prepublishOnly",
     "expo-module": "expo-module",
     "open:ios": "xed example/ios",
-    "open:android": "open -a \"Android Studio\" example/android"
+    "open:android": "open -a \"Android Studio\" example/android",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
   },
   "keywords": [
     "react-native",

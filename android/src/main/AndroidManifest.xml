@@ -1,16 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-
-    <!-- Foreground service permissions -->
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
-
-    <application>
-        <!-- Foreground service for Pomodoro timer -->
-        <service
-            android:name="expo.modules.pomodoroforegroundservice.PomodoroForegroundService"
-            android:foregroundServiceType="mediaPlayback"
-            android:exported="false" />
-    </application>
-
+  <service
+    android:name="expo.modules.pomodoroforegroundservice.PomodoroForegroundService"
+    android:foregroundServiceType="mediaPlayback"
+    android:exported="false" />
 </manifest>
