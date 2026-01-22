@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "forground-persisted-notification": ["../src/index"],
+      "forground-persisted-notification/*": ["../src/*"]
+    }
+  }
+}

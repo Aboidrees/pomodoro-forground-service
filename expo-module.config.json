@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ForgroundPersistedNotificationModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.forgroundpersistednotification.ForgroundPersistedNotificationModule"]
+  }
+}
