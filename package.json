@@ -1,7 +1,6 @@
-{
-  "name": "forground-persisted-notification",
+{  "name": "pomodoro-foreground-service",
   "version": "0.1.0",
-  "description": "My new module",
+  "description": "Android foreground service module for Pomodoro timer with persistent sticky notifications",
   "main": "build/index.js",
   "types": "build/index.d.ts",
   "scripts": {
@@ -18,16 +17,18 @@
   "keywords": [
     "react-native",
     "expo",
-    "forground-persisted-notification",
-    "ForgroundPersistedNotification"
+    "foreground-service",
+    "pomodoro",
+    "timer",
+    "sticky-notification"
   ],
-  "repository": "https://github.com/Aboidrees/forground-persisted-notification.git",
+  "repository": "https://github.com/aboidrees/pomodoro-foreground-service.git",
   "bugs": {
-    "url": "https://github.com/Aboidrees/forground-persisted-notification.git/issues"
+    "url": "https://github.com/aboidrees/pomodoro-foreground-service.git/issues"
   },
   "author": "Muhammad Yousif <m.alshf3ee@gmail.com> (Aboidrees)",
   "license": "MIT",
-  "homepage": "https://github.com/Aboidrees/forground-persisted-notification.git#readme",
+  "homepage": "https://github.com/aboidrees/pomodoro-foreground-service.git#readme",
   "dependencies": {},
   "devDependencies": {
     "@types/react": "~19.1.0",

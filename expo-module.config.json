@@ -1,9 +1,6 @@
 {
-  "platforms": ["apple", "android", "web"],
-  "apple": {
-    "modules": ["ForgroundPersistedNotificationModule"]
-  },
+{\n  "platforms": ["android"],
   "android": {
-    "modules": ["expo.modules.forgroundpersistednotification.ForgroundPersistedNotificationModule"]
+    "modules": ["expo.modules.pomodoroforegroundservice.PomodoroForegroundServiceModule"]
   }
 }
